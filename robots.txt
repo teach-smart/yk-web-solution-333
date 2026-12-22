@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Sitemap: https://yk-web-solutions.pages.dev/sitemap.xml
